@@ -1,4 +1,4 @@
-FROM python:3.15.3-alpine@sha256:f45f653bdb4fe612ace86462b88f185fbcd54d2a000bff80be87fc09e1605732
+FROM python:3.15.3-alpine@sha256:ea999940db7b53a00bca06859e4f9e029f432f6c9a30a5138ef3a6e74925d568
 
 # Lets Renovate find this project's releases: it resolves a Docker image to a
 # source repo through this label, and without it a bump PR arrives with no
